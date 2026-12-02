@@ -1,0 +1,229 @@
+
+/* =====================================
+   PRECOOPERATIVA - DISEÑO GENERAL
+   ===================================== */
+
+.pagina,
+.pagina * {
+  box-sizing: border-box !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.pagina {
+  min-height: 100vh !important;
+  width: 100% !important;
+  padding: 32px !important;
+  background: #f5f5ef !important;
+  color: #354536 !important;
+  font-size: 14px !important;
+}
+
+/* ENCABEZADOS */
+
+.pagina header {
+  margin-bottom: 28px !important;
+}
+
+.pagina h1 {
+  color: #354536 !important;
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  margin: 0 0 8px !important;
+}
+
+.pagina header p {
+  color: #788477 !important;
+  font-size: 15px !important;
+  margin: 0 !important;
+}
+
+.pagina h2 {
+  color: #405442 !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+/* TARJETAS Y PANELES */
+
+.pagina .tarjeta,
+.pagina .panel,
+.pagina .card {
+  background: #ffffff !important;
+  border: 1px solid #e9ebe4 !important;
+  border-radius: 12px !important;
+  padding: 22px !important;
+  box-shadow: 0 2px 8px rgba(40, 60, 40, 0.05) !important;
+}
+
+.pagina .resumen {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 18px !important;
+  margin-bottom: 24px !important;
+}
+
+.pagina .tarjeta span {
+  color: #788477 !important;
+  font-size: 14px !important;
+}
+
+.pagina .tarjeta h2 {
+  color: #607b62 !important;
+  font-size: 28px !important;
+  margin: 8px 0 0 !important;
+}
+
+/* ENCABEZADOS DE PANELES */
+
+.pagina .encabezado-panel {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important;
+  margin-bottom: 20px !important;
+}
+
+.pagina .encabezado-panel h2 {
+  margin: 0 0 5px !important;
+}
+
+.pagina .encabezado-panel p {
+  color: #849082 !important;
+  font-size: 14px !important;
+}
+
+/* BOTONES */
+
+.pagina button,
+.pagina .boton-volver,
+.pagina .boton-actualizar,
+.pagina .boton-guardar,
+.pagina .volver-inicio {
+  display: inline-block !important;
+  padding: 10px 16px !important;
+  border: 1px solid #607b62 !important;
+  border-radius: 7px !important;
+  background: #607b62 !important;
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  transition: background 0.2s ease !important;
+}
+
+.pagina button:hover,
+.pagina .boton-volver:hover,
+.pagina .boton-actualizar:hover,
+.pagina .boton-guardar:hover,
+.pagina .volver-inicio:hover {
+  background: #49664d !important;
+}
+
+.pagina button:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+}
+
+/* TABLAS */
+
+.pagina .tabla {
+  width: 100% !important;
+  overflow-x: auto !important;
+}
+
+.pagina table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background: #ffffff !important;
+  text-align: left !important;
+}
+
+.pagina th,
+.pagina td {
+  padding: 13px 12px !important;
+  border-bottom: 1px solid #e9ede6 !important;
+  text-align: left !important;
+}
+
+.pagina th {
+  background: #f1f4ee !important;
+  color: #526b56 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.pagina td {
+  color: #526052 !important;
+  font-size: 14px !important;
+}
+
+/* FORMULARIOS */
+
+.pagina input,
+.pagina select,
+.pagina textarea {
+  max-width: 100% !important;
+  padding: 10px 12px !important;
+  border: 1px solid #dce3d8 !important;
+  border-radius: 7px !important;
+  background: #ffffff !important;
+  color: #354536 !important;
+  font-size: 14px !important;
+  outline: none !important;
+}
+
+.pagina input:focus,
+.pagina select:focus,
+.pagina textarea:focus {
+  border-color: #829b80 !important;
+}
+
+/* MENSAJES */
+
+.pagina .error {
+  padding: 12px !important;
+  border-radius: 7px !important;
+  background: #fff0ed !important;
+  color: #b94d42 !important;
+}
+
+.pagina .exito {
+  padding: 12px !important;
+  border-radius: 7px !important;
+  background: #edf5eb !important;
+  color: #47794c !important;
+}
+
+/* BOTÓN VOLVER */
+
+.pagina .boton-volver {
+  display: inline-block !important;
+  margin-bottom: 20px !important;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 650px) {
+  .pagina {
+    padding: 16px !important;
+  }
+
+  .pagina h1 {
+    font-size: 24px !important;
+  }
+
+  .pagina .tarjeta,
+  .pagina .panel {
+    padding: 16px !important;
+  }
+
+  .pagina .encabezado-panel {
+    align-items: flex-start !important;
+  }
+
+  .pagina table {
+    min-width: 600px !important;
+  }
+}
